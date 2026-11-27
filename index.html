@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Levelz Dances | Dance videos, challenges and new drops</title>
+  <meta
+    name="description"
+    content="Levelz Dances: watch the latest dance videos on YouTube and TikTok. New videos appear here the moment they go live."
+  />
+  <!-- ADSENSE: replace ca-pub-XXXXXXXXXXXXXXXX with your publisher ID -->
+  <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXXXXXXXX" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Main">
+        <a class="logo" href="./index.html">Levelz<b>.</b>Dances</a>
+        <button class="menu" aria-label="Toggle menu" id="menu">&#9776;</button>
+        <ul id="links">
+          <li><a href="./index.html#videos">Videos</a></li>
+          <li><a href="./index.html#follow">Follow</a></li>
+          <li><a href="./about.html">About</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="home">
+      <div class="hero">
+        <div class="wrap grid">
+          <div>
+            <div class="live" id="live">
+              <span class="dot"></span><span id="liveTxt">Checking for new videos…</span>
+            </div>
+            <h1><span>Level</span><span>up your</span><span>moves.</span></h1>
+            <p>
+              Dance videos, challenges and behind-the-scenes from Levelz Dances.
+              Pick a video below and watch it on YouTube, or follow on TikTok for
+              daily clips.
+            </p>
+            <div class="cta">
+              <a class="btn main" href="./index.html#videos">Watch videos</a>
+              <a class="btn ghost" id="ttHero" href="#" target="_blank" rel="noopener">Follow on TikTok</a>
+            </div>
+          </div>
+          <a class="latest" id="latest" href="./index.html#videos" target="_blank" rel="noopener" aria-label="Latest video">
+            <div class="t" id="latestThumb"><div class="play"><i></i></div></div>
+            <h3 id="latestTitle">Loading latest video…</h3>
+            <small id="latestDate">Newest upload</small>
+          </a>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="ad" data-ad></div>
+
+        <section id="videos">
+          <div class="head">
+            <div>
+              <h2>Latest videos</h2>
+              <p>Select a card to watch on YouTube. This list refreshes itself.</p>
+            </div>
+            <a class="btn ghost" id="ytAll" href="#" target="_blank" rel="noopener">View channel</a>
+          </div>
+          <div class="note" id="demoNote" hidden>
+            Demo mode: add your YouTube API key and channel ID in the CONFIG
+            block of <code>script.js</code> to show your real videos.
+          </div>
+          <div class="cards" id="cards" aria-live="polite">
+            <div class="skel"></div><div class="skel"></div><div class="skel"></div>
+          </div>
+        </section>
+
+        <div class="ad" data-ad></div>
+
+        <section id="follow">
+          <div class="band">
+            <div>
+              <h2>Daily clips on TikTok</h2>
+              <p>Short dances and trends land on TikTok first.</p>
+            </div>
+            <a class="btn" id="ttBand" href="#" target="_blank" rel="noopener">Open TikTok</a>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <article class="page" id="about">
+        <h1>About Levelz Dances</h1>
+        <p>
+          Levelz Dances is a dance brand and content channel. We post
+          choreography, challenges and dance tutorials on YouTube and TikTok for
+          dancers of every level.
+        </p>
+        <p>
+          Our goal is simple: help people move better and have fun doing it. New
+          videos are posted regularly, and this site updates automatically when
+          one goes live.
+        </p>
+      </article>
+
+      <article class="page" id="contact">
+        <h1>Contact</h1>
+        <p>
+          For collaborations, bookings or questions, send a message. We reply
+          within a few days.
+        </p>
+        <form id="cform">
+          <input name="name" placeholder="Your name" required aria-label="Your name" />
+          <input name="email" type="email" placeholder="Your email" required aria-label="Your email" />
+          <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="honeypot" />
+          <textarea name="msg" rows="5" placeholder="Your message" required aria-label="Your message"></textarea>
+          <button class="btn main" type="submit">Send message</button>
+        </form>
+        <p id="cmsg"></p>
+      </article>
+
+      <article class="page" id="privacy">
+        <h1>Privacy Policy</h1>
+        <p>Last updated: <span id="pdate"></span></p>
+        <h2>Information we collect</h2>
+        <p>
+          We do not require an account. If you use the contact form, we receive
+          the name, email and message you send. Our servers and hosting provider
+          may log standard technical data such as IP address and browser type.
+        </p>
+        <h2>Cookies and advertising</h2>
+        <p>
+          We use Google AdSense to show ads. Google and its partners use cookies
+          to serve ads based on your visits to this and other sites. You can opt
+          out of personalised ads at
+          <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google Ad Settings</a>.
+          We only load advertising cookies after you accept them in the cookie
+          banner.
+        </p>
+        <h2>Third-party content</h2>
+        <p>
+          Video titles and thumbnails come from YouTube. Links to YouTube and
+          TikTok are governed by their own privacy policies.
+        </p>
+        <h2>Your choices</h2>
+        <p>
+          You can change your cookie choice at any time by clearing this site's
+          data in your browser. Contact us for any privacy request.
+        </p>
+      </article>
+
+      <article class="page" id="terms">
+        <h1>Terms of Use</h1>
+        <p>
+          All videos, images and text on this site belong to Levelz Dances or
+          their respective owners. You may share links, but you may not copy or
+          resell our content without written permission.
+        </p>
+        <p>This site is provided as is. We may update or remove content at any time.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; <span id="yr"></span> Levelz Dances</span>
+      <span>
+        <a href="./about.html">About</a>
+        <a href="./contact.html">Contact</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms</a>
+      </span>
+    </div>
+  </footer>
+
+  <div id="toast" role="status"></div>
+  <div id="consent" role="dialog" aria-label="Cookie consent">
+    <p>
+      We use cookies for ads and to improve the site. Accept to allow
+      personalised ads, or decline to see non-personalised ads.
+    </p>
+    <button class="btn main" id="accept">Accept</button>
+    <button class="btn ghost" id="decline">Decline</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
