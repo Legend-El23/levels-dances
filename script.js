@@ -11,7 +11,7 @@
   const CONFIG = {
     YT_CHANNEL_URL: "https://www.youtube.com/@levelsdances",
     TIKTOK_URL: "https://www.tiktok.com/@levelsdances?_r=1&_t=ZS-9BjpPcinbLp",
-    ADSENSE_CLIENT: "",
+    ADSENSE_CLIENT: "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6235531076395801",
     AD_SLOT: "",
     POLL_SECONDS: 300,
     demo: true, // flipped to false automatically once /api/videos responds
